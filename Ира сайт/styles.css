@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    background-color: #d4eaff;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #d4eaff;
+    min-height: 100vh;
+    padding: 15px 20px; /* Уменьшено с 40px */
+}
+
+/* Контейнер для центрирования содержимого */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: transparent;
+}
+
+/* ========================================
+   СТИЛИ ЗАГОЛОВКОВ
+   ======================================== */
+
+h1 {
+    color: #3f0942;
+    font-weight: bold;
+    font-size: 45px;
+    text-align: center;
+    margin-bottom: 15px; /* Уменьшено с 30px */
+    letter-spacing: 4px;
+}
+
+h2 {
+    color: black;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 15px; /* Уменьшено с 20px */
+    font-weight: bold;
+}
+
+h3 {
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+}
+
+h4 {
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+}
+
+p {
+    color: black;
+    font-size: 20px;
+    margin: 0;
+    line-height: 1.4; /* Уменьшено с 1.5 */
+}
+
+/* ========================================
+   СТИЛИ ДЛЯ СВАЙП-КАРУСЕЛИ
+   ======================================== */
+
+.carousel-container {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.carousel-wrapper {
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    cursor: grab;
+    border-radius: 15px;
+}
+
+.carousel-wrapper:active {
+    cursor: grabbing;
+}
+
+.carousel-wrapper::-webkit-scrollbar {
+    height: 4px; /* Уменьшено с 6px */
+}
+
+.carousel-wrapper::-webkit-scrollbar-track {
+    background: rgba(63, 9, 66, 0.1);
+    border-radius: 10px;
+}
+
+.carousel-wrapper::-webkit-scrollbar-thumb {
+    background: rgba(63, 9, 66, 0.3);
+    border-radius: 10px;
+}
+
+.carousel-slides {
+    display: flex;
+    gap: 15px; /* Уменьшено с 20px */
+    padding: 8px; /* Уменьшено с 10px */
+}
+
+.carousel-slide {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 15px; /* Уменьшено с 20px */
+    transition: transform 0.3s ease;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 12px; /* Уменьшено с 20px */
+    padding-bottom: 8px; /* Уменьшено с 10px */
+    border-bottom: 2px solid rgba(63, 9, 66, 0.2);
+}
+
+.section-title h3 {
+    font-size: 24px; /* Уменьшено с 28px */
+    color: #3f0942;
+    font-weight: bold;
+}
+
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.price-table td {
+    border: none;
+    padding: 8px 12px; /* Уменьшено с 12px 15px */
+    vertical-align: top;
+    background-color: transparent;
+    border-bottom: 1px dashed rgba(63, 9, 66, 0.15);
+}
+
+.price-table td:last-child {
+    text-align: right;
+    font-weight: normal;
+    white-space: nowrap;
+}
+
+.price-table td:first-child {
+    text-align: left;
+}
+
+.price-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Кнопки навигации */
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px; /* Уменьшено с 25px */
+}
+
+.nav-btn {
+    background: rgba(63, 9, 66, 0.8);
+    color: white;
+    border: none;
+    width: 40px; /* Уменьшено с 45px */
+    height: 40px; /* Уменьшено с 45px */
+    border-radius: 50%;
+    font-size: 20px; /* Уменьшено с 24px */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: monospace;
+}
+
+.nav-btn:hover {
+    background: #3f0942;
+    transform: scale(1.05);
+}
+
+.nav-btn:active {
+    transform: scale(0.95);
+}
+
+/* Индикаторы */
+.indicators {
+    display: flex;
+    justify-content: center;
+    gap: 8px; /* Уменьшено с 10px */
+    margin-top: 12px; /* Уменьшено с 20px */
+}
+
+.indicator {
+    width: 8px; /* Уменьшено с 10px */
+    height: 8px; /* Уменьшено с 10px */
+    border-radius: 50%;
+    background: rgba(63, 9, 66, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.indicator.active {
+    background: #3f0942;
+    width: 20px; /* Уменьшено с 25px */
+    border-radius: 10px;
+}
+
+/* ========================================
+   БЛОК КОНТАКТОВ
+   ======================================== */
+
+.contacts-section {
+    text-align: center;
+    margin-top: 20px; /* Уменьшено с 50px */
+    margin-bottom: 15px; /* Уменьшено с 30px */
+}
+
+.contacts-title {
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px; /* Уменьшено с 20px */
+    text-align: center;
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px; /* Уменьшено с 30px */
+    flex-wrap: wrap;
+}
+
+.social-link {
+    display: inline-block;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    text-decoration: none;
+}
+
+.social-link:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+.social-link:active {
+    transform: scale(0.95);
+}
+
+.social-icon {
+    width: 45px; /* Уменьшено с 50px */
+    height: 45px; /* Уменьшено с 50px */
+    display: block;
+}
+
+.dikidi-letter {
+    width: 45px; /* Уменьшено с 50px */
+    height: 45px; /* Уменьшено с 50px */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 28px; /* Уменьшено с 32px */
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.social-link:hover .dikidi-letter {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+/* ========================================
+   АДАПТИВНОСТЬ
+   ======================================== */
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px 15px; /* Уменьшено */
+    }
+    
+    h1 {
+        font-size: 35px;
+        margin-bottom: 10px;
+    }
+    
+    h2 {
+        margin-bottom: 10px;
+    }
+    
+    .carousel-slide {
+        padding: 12px; /* Уменьшено с 15px */
+    }
+    
+    .price-table td {
+        padding: 6px 8px; /* Уменьшено */
+        font-size: 16px;
+    }
+    
+    p {
+        font-size: 16px;
+    }
+    
+    .section-title h3 {
+        font-size: 20px;
+    }
+    
+    .social-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .dikidi-letter {
+        width: 40px;
+        height: 40px;
+        font-size: 24px;
+    }
+    
+    .nav-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+}
