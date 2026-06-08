@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Pilna</title>
+    
+    <!-- Подключение CSS файла -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>P i l n a</h1>
+    <div class="container">        
+        <!-- Заголовок с датой (заполняется через JavaScript) -->
+        <h2 id="price-header">Прайс-Лист на </h2>
+        
+        <div class="carousel-container">
+            <!-- Обертка для свайп-карусели -->
+            <div class="carousel-wrapper" id="carouselWrapper">
+                <div class="carousel-slides" id="carouselSlides">
+                    
+                    <!-- Слайд 1: Маникюр -->
+                    <div class="carousel-slide" data-index="0">
+                        <div class="section-title">
+                            <h3>Маникюр</h3>
+                        </div>
+                        <table class="price-table">
+                            <tr>
+                                <td><p>Маникюр гигиенический</p></td>
+                                <td><p>500 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Маникюр с покрытием Гель-лак</p></td>
+                                <td><p>2 000 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Маникюр "Пленки" + укрепление</p></td>
+                                <td><p>2 200 ₽</p></td>
+                            </tr>
+                        </table>
+                    </div>
+                    
+                    <!-- Слайд 2: Наращивание -->
+                    <div class="carousel-slide" data-index="1">
+                        <div class="section-title">
+                            <h3>Наращивание</h3>
+                        </div>
+                        <table class="price-table">
+                            <tr>
+                                <td><p>Наращивание XS</p></td>
+                                <td><p>2 600 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Наращивание S</p></td>
+                                <td><p>2 900 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Наращивание M</p></td>
+                                <td><p>3 200 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Наращивание L</p></td>
+                                <td><p>3 500 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Наращивание XL</p></td>
+                                <td><p>3 700 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Наращивание XXL</p></td>
+                                <td><p>4 000 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Наращивание XXXL</p></td>
+                                <td><p>4 200 ₽</p></td>
+                            </tr>
+                        </table>
+                    </div>
+                    
+                    <!-- Слайд 3: Коррекция -->
+                    <div class="carousel-slide" data-index="2">
+                        <div class="section-title">
+                            <h3>Коррекция</h3>
+                        </div>
+                        <table class="price-table">
+                            <tr>
+                                <td><p>Коррекция XS</p></td>
+                                <td><p>2 300 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Коррекция S</p></td>
+                                <td><p>2 500 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Коррекция M</p></td>
+                                <td><p>2 800 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Коррекция L</p></td>
+                                <td><p>3 000 ₽</p></td>
+                            </tr>
+                        </table>
+                    </div>
+                    
+                    <!-- Слайд 4: Снятие -->
+                    <div class="carousel-slide" data-index="3">
+                        <div class="section-title">
+                            <h3>Снятие</h3>
+                        </div>
+                        <table class="price-table">
+                            <tr>
+                                <td><p>Снятие гель-лака</p></td>
+                                <td><p>600 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Снятие наращивания</p></td>
+                                <td><p>800 ₽</p></td>
+                            </tr>
+                        </table>
+                    </div>
+                    
+                    <!-- Слайд 5: Уход за ручками -->
+                    <div class="carousel-slide" data-index="4">
+                        <div class="section-title">
+                            <h3>Уход за ручками</h3>
+                        </div>
+                        <table class="price-table">
+                            <tr>
+                                <td><p>SPA-уход</p></td>
+                                <td><p>500 ₽</p></td>
+                            </tr>
+                            <tr>
+                                <td><p>Массаж кистей рук</p></td>
+                                <td><p>100 ₽</p></td>
+                            </tr>
+                        </table>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <!-- Кнопки навигации -->
+            <div class="nav-buttons">
+                <button class="nav-btn" id="prevBtn">←</button>
+                <button class="nav-btn" id="nextBtn">→</button>
+            </div>
+            
+            <!-- Индикаторы -->
+            <div class="indicators" id="indicators"></div>
+        </div>
+    </div>
+    
+    <!-- Блок с контактами -->
+    <div class="contacts-section">
+        <h2 class="contacts-title">Мои контакты</h2>
+        <div class="social-buttons">
+            <!-- Telegram -->
+            <a href="https://t.me/ira_nailsss" target="_blank" class="social-link" title="Telegram">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/telegram.svg" alt="Telegram" class="social-icon">
+            </a>
+            <!-- DIKIDI (стилизованная буква D) -->
+            <a href="https://dikidi.net/1652776" target="_blank" class="social-link" title="DIKIDI">
+                <div class="dikidi-letter">D</div>
+            </a>
+        </div>
+    </div>
+    
+    <!-- Подключение JavaScript файла -->
+    <script src="script.js"></script>
+</body>
+</html>
